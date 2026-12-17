@@ -1,0 +1,10 @@
+t,type,details
+1000,mode_switch,mode=pred_img horizon_s=0.25
+1000,home,start
+1003.13197,pred_reset,gating: jump 23.4° > 20°
+1004.885885,pred_reset,gating: jump 20.7° > 20°
+1005.883806,pred_reset,gating: jump 20.6° > 20°
+1006.260219,pred_reset,gating: jump 22.9° > 20°
+1025.506339,pred_reset,gating: jump 21.6° > 20°
+1028.008817,pred_reset,gating: jump 21.9° > 20°
+1029.758541,pred_reset,gating: jump 20.6° > 20°

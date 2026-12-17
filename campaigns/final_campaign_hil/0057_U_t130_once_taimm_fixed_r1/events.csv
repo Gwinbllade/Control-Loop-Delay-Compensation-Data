@@ -1,0 +1,25 @@
+t,type,details
+130633.271402,mode_switch,mode=pred_ang horizon_s=0.25
+130633.271408,home,start
+130634.250567,clock_sync,drift_ppm=-2459.3 n_bins=60 span_s=59.2 rtt_min_s=0.004176400005235337 n_updates=19290 n_resets=0 last_update_age_s=0.085
+130634.731664,latency_estimate,tau_cam=0.160 lag=0.090 H=0.383 contrast=0.00
+130639.731774,latency_estimate,tau_cam=0.160 lag=0.112 H=0.374 contrast=0.00
+130644.254987,clock_sync,drift_ppm=-2459.4 n_bins=60 span_s=59.0 rtt_min_s=0.004176400005235337 n_updates=19330 n_resets=0 last_update_age_s=0.026
+130644.729221,latency_estimate,tau_cam=0.160 lag=0.083 H=0.306 contrast=0.00
+130649.730068,latency_estimate,tau_cam=0.160 lag=0.105 H=0.396 contrast=0.00
+130654.258883,clock_sync,drift_ppm=-2456.5 n_bins=60 span_s=58.2 rtt_min_s=0.004176400005235337 n_updates=19369 n_resets=0 last_update_age_s=0.215
+130654.854742,latency_estimate,tau_cam=0.160 lag=0.118 H=0.283 contrast=0.00
+130659.981528,latency_estimate,tau_cam=0.160 lag=0.120 H=0.382 contrast=0.00
+130664.261708,clock_sync,drift_ppm=-2455.4 n_bins=60 span_s=58.2 rtt_min_s=0.004176400005235337 n_updates=19409 n_resets=0 last_update_age_s=0.156
+130665.104984,latency_estimate,tau_cam=0.160 lag=0.117 H=0.283 contrast=0.00
+130670.106282,latency_estimate,tau_cam=0.160 lag=0.117 H=0.284 contrast=0.00
+130674.265193,clock_sync,drift_ppm=-2454.1 n_bins=60 span_s=58.7 rtt_min_s=0.004176400005235337 n_updates=19449 n_resets=0 last_update_age_s=0.096
+130675.104634,latency_estimate,tau_cam=0.160 lag=0.120 H=0.342 contrast=0.00
+130675.472666,target_lost,frame=326
+130675.597984,target_reacquired,frame=327 lost_s=0.125
+130680.229924,latency_estimate,tau_cam=0.160 lag=0.119 H=0.411 contrast=0.00
+130684.268594,clock_sync,drift_ppm=-2454.7 n_bins=60 span_s=59.5 rtt_min_s=0.004176400005235337 n_updates=19489 n_resets=0 last_update_age_s=0.034
+130685.231471,latency_estimate,tau_cam=0.160 lag=0.119 H=0.391 contrast=0.00
+130690.376001,latency_estimate,tau_cam=0.160 lag=0.119 H=0.306 contrast=0.00
+130694.271926,clock_sync,drift_ppm=-2456.6 n_bins=60 span_s=58.7 rtt_min_s=0.00452699999732431 n_updates=19528 n_resets=0 last_update_age_s=0.225
+130694.730416,track_reinit,"innovation -110.6° (std 12.4°, dt=126 ms), v0=(+0, +12) °/s"

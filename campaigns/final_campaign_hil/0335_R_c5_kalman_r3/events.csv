@@ -1,0 +1,23 @@
+t,type,details
+182607.315084,mode_switch,mode=pred_ang horizon_s=0.2
+182607.315091,home,start
+182612.294806,clock_sync,drift_ppm=-2457.8 n_bins=60 span_s=58.2 rtt_min_s=0.0022779999999329448 n_updates=39166 n_resets=0 last_update_age_s=0.166
+182613.052406,target_lost,frame=35
+182613.183716,pred_reset,target not found for 5 frames in a row (0.62 s)
+182613.552843,target_reacquired,frame=39 lost_s=0.500
+182618.811663,pred_reset,target not found for 4 frames in a row (0.50 s)
+182618.802859,target_lost,frame=81
+182619.677669,target_reacquired,frame=88 lost_s=0.875
+182622.298924,clock_sync,drift_ppm=-2462.3 n_bins=60 span_s=58.7 rtt_min_s=0.0022779999999329448 n_updates=39206 n_resets=0 last_update_age_s=0.104
+182622.552438,target_lost,frame=111
+182622.677689,target_reacquired,frame=112 lost_s=0.125
+182628.17723,target_lost,frame=156
+182628.311738,pred_reset,target not found for 5 frames in a row (0.62 s)
+182629.052445,target_reacquired,frame=163 lost_s=0.875
+182629.310081,pred_reset,gating: jump 13.5° > 8°
+182632.301229,clock_sync,drift_ppm=-2462.3 n_bins=60 span_s=59.0 rtt_min_s=0.0022779999999329448 n_updates=39246 n_resets=0 last_update_age_s=0.045
+182632.683274,pred_reset,target not found for 4 frames in a row (0.50 s)
+182632.677613,target_lost,frame=192
+182632.927354,target_reacquired,frame=194 lost_s=0.250
+182638.552353,target_lost,frame=239
+182638.684136,pred_reset,target not found for 5 frames in a row (0.63 s)

@@ -1,0 +1,5 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1050.366667,target_lost,frame=1511
+1050.466667,target_reacquired,frame=1514 lost_s=0.100

@@ -1,0 +1,21 @@
+t,type,details
+179401.758257,mode_switch,mode=pred_ang horizon_s=0.25
+179401.758267,home,start
+179403.309514,latency_estimate,tau_cam=0.050 lag=0.090 H=0.283 contrast=0.00
+179408.296124,latency_estimate,tau_cam=0.050 lag=0.103 H=0.189 contrast=0.00
+179411.267411,clock_sync,drift_ppm=-2461.6 n_bins=60 span_s=58.5 rtt_min_s=0.0023045999987516552 n_updates=26445 n_resets=0 last_update_age_s=0.166
+179413.298214,latency_estimate,tau_cam=0.093 lag=0.085 H=0.310 contrast=4.90
+179418.310744,latency_estimate,tau_cam=0.146 lag=0.083 H=0.355 contrast=2.32
+179421.269479,clock_sync,drift_ppm=-2460.4 n_bins=60 span_s=58.2 rtt_min_s=0.0023045999987516552 n_updates=26485 n_resets=0 last_update_age_s=0.104
+179423.422117,latency_estimate,tau_cam=0.201 lag=0.088 H=0.421 contrast=1.45
+179428.548028,latency_estimate,tau_cam=0.191 lag=0.109 H=0.416 contrast=1.61
+179431.273995,clock_sync,drift_ppm=-2459.9 n_bins=60 span_s=58.5 rtt_min_s=0.0023045999987516552 n_updates=26525 n_resets=0 last_update_age_s=0.045
+179433.670826,latency_estimate,tau_cam=0.168 lag=0.110 H=0.284 contrast=2.86
+179438.798563,latency_estimate,tau_cam=0.172 lag=0.103 H=0.302 contrast=7.01
+179441.276384,clock_sync,drift_ppm=-2461.2 n_bins=60 span_s=59.5 rtt_min_s=0.0023045999987516552 n_updates=26564 n_resets=0 last_update_age_s=0.235
+179443.798528,latency_estimate,tau_cam=0.200 lag=0.113 H=0.340 contrast=5.29
+179448.922038,latency_estimate,tau_cam=0.225 lag=0.112 H=0.469 contrast=6.77
+179451.280823,clock_sync,drift_ppm=-2460.8 n_bins=60 span_s=58.5 rtt_min_s=0.0023045999987516552 n_updates=26604 n_resets=0 last_update_age_s=0.175
+179454.047114,latency_estimate,tau_cam=0.228 lag=0.116 H=0.439 contrast=1.26
+179459.047167,latency_estimate,tau_cam=0.153 lag=0.118 H=0.402 contrast=3.74
+179461.283238,clock_sync,drift_ppm=-2460.9 n_bins=60 span_s=59.0 rtt_min_s=0.003821499994955957 n_updates=26644 n_resets=0 last_update_age_s=0.114

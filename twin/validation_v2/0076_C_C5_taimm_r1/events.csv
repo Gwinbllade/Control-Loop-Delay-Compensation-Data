@@ -1,0 +1,55 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1000.011061,latency_estimate,tau_cam=0.050 lag=0.090 H=0.276 contrast=0.00
+1001.166667,target_lost,frame=35
+1001.3,target_reacquired,frame=39 lost_s=0.133
+1002.7,target_lost,frame=81
+1002.933333,target_reacquired,frame=88 lost_s=0.233
+1003.7,target_lost,frame=111
+1003.733333,target_reacquired,frame=112 lost_s=0.033
+1005.043017,latency_estimate,tau_cam=0.050 lag=0.151 H=0.336 contrast=21.13
+1005.2,target_lost,frame=156
+1005.433333,target_reacquired,frame=163 lost_s=0.233
+1006.4,target_lost,frame=192
+1006.466667,target_reacquired,frame=194 lost_s=0.067
+1007.966667,target_lost,frame=239
+1008.066667,target_reacquired,frame=242 lost_s=0.100
+1009.066667,target_lost,frame=272
+1009.266667,target_reacquired,frame=278 lost_s=0.200
+1010.073822,latency_estimate,tau_cam=0.050 lag=0.123 H=0.306 contrast=16.99
+1010.233333,target_lost,frame=307
+1010.333333,target_reacquired,frame=310 lost_s=0.100
+1011.633333,target_lost,frame=349
+1011.766667,target_reacquired,frame=353 lost_s=0.133
+1013.785987,frame_drop,gap 52.7 ms
+1014.1,target_lost,frame=423
+1014.3,target_reacquired,frame=429 lost_s=0.200
+1015.110194,latency_estimate,tau_cam=0.050 lag=0.115 H=0.286 contrast=12.13
+1015.766667,target_lost,frame=473
+1015.9,target_reacquired,frame=477 lost_s=0.133
+1017.366667,target_lost,frame=521
+1017.433333,target_reacquired,frame=523 lost_s=0.067
+1018.566667,target_lost,frame=557
+1018.766667,target_reacquired,frame=563 lost_s=0.200
+1019.633333,target_lost,frame=589
+1019.7,target_reacquired,frame=591 lost_s=0.067
+1020.14602,latency_estimate,tau_cam=0.050 lag=0.113 H=0.301 contrast=17.38
+1020.566667,target_lost,frame=617
+1020.666667,target_reacquired,frame=620 lost_s=0.100
+1022.266667,target_lost,frame=668
+1022.3,target_reacquired,frame=669 lost_s=0.033
+1023.366667,target_lost,frame=701
+1023.466667,target_reacquired,frame=704 lost_s=0.100
+1024.0536,frame_drop,gap 53.6 ms
+1025,target_lost,frame=750
+1025.033333,target_reacquired,frame=751 lost_s=0.033
+1025.175798,latency_estimate,tau_cam=0.050 lag=0.114 H=0.299 contrast=18.86
+1026.233333,target_lost,frame=787
+1026.3,target_reacquired,frame=789 lost_s=0.067
+1027.066667,target_lost,frame=812
+1027.266667,target_reacquired,frame=818 lost_s=0.200
+1028.066667,target_lost,frame=842
+1028.133333,target_reacquired,frame=844 lost_s=0.067
+1029.3,target_lost,frame=879
+1029.4,target_reacquired,frame=882 lost_s=0.100

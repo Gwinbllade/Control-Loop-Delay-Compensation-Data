@@ -1,0 +1,12 @@
+t,type,details
+129891.575644,mode_switch,mode=pred_ang horizon_s=0.25
+129891.57565,home,start
+129892.033308,latency_estimate,tau_cam=0.160 lag=0.090 H=0.383 contrast=0.00
+129894.008195,clock_sync,drift_ppm=-2457.7 n_bins=60 span_s=58.7 rtt_min_s=0.0024234000011347234 n_updates=16348 n_resets=0 last_update_age_s=0.086
+129897.045799,latency_estimate,tau_cam=0.160 lag=0.092 H=0.336 contrast=0.00
+129902.158442,latency_estimate,tau_cam=0.157 lag=0.115 H=0.394 contrast=4.47
+129904.01201,clock_sync,drift_ppm=-2455.9 n_bins=60 span_s=58.7 rtt_min_s=0.0024234000011347234 n_updates=16388 n_resets=0 last_update_age_s=0.024
+129907.168803,latency_estimate,tau_cam=0.180 lag=0.112 H=0.320 contrast=2.76
+129912.283052,latency_estimate,tau_cam=0.218 lag=0.106 H=0.442 contrast=5.52
+129914.016083,clock_sync,drift_ppm=-2455.5 n_bins=60 span_s=58.5 rtt_min_s=0.0024234000011347234 n_updates=16427 n_resets=0 last_update_age_s=0.216
+129917.28325,latency_estimate,tau_cam=0.206 lag=0.116 H=0.329 contrast=1.22

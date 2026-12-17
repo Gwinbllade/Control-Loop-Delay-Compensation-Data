@@ -1,0 +1,24 @@
+{
+  "duration_s": 30.866060400003335,
+  "cpu_process_s": 9.46875,
+  "cpu_load": 0.3067689843566488,
+  "cpu_count": 8,
+  "rows": {
+    "frames": 241,
+    "servo": 3067,
+    "truth": 241,
+    "events": 5,
+    "cmds": 156
+  },
+  "frames": 241,
+  "median_frame_period_s": 0.12499150000803638,
+  "clock_sync": {
+    "drift_ppm": -2455.8,
+    "n_bins": 60,
+    "span_s": 58.5,
+    "rtt_min_s": 0.004873099998803809,
+    "n_updates": 21268,
+    "n_resets": 0,
+    "last_update_age_s": 0.152
+  }
+}

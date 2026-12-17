@@ -1,0 +1,8 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1004.989861,frame_drop,gap 89.9 ms
+1005.410128,frame_drop,gap 53.6 ms
+1014.733722,frame_drop,gap 77.2 ms
+1039.987322,frame_drop,gap 53.6 ms
+1056.690249,frame_drop,gap 89.9 ms

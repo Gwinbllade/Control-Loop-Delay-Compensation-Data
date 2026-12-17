@@ -1,0 +1,17 @@
+t,type,details
+132627.31002,mode_switch,mode=pred_img horizon_s=0.15
+132627.310028,home,start
+132630.238643,pred_reset,gating: jump 32.2° > 20°
+132631.113959,pred_reset,gating: jump 24.3° > 20°
+132632.489985,pred_reset,gating: jump 20.4° > 20°
+132633.237977,pred_reset,gating: jump 21.9° > 20°
+132634.926944,clock_sync,drift_ppm=-2453.0 n_bins=60 span_s=58.5 rtt_min_s=0.004617400001734495 n_updates=27241 n_resets=0 last_update_age_s=0.245
+132636.237446,pred_reset,gating: jump 23.8° > 20°
+132637.864657,pred_reset,gating: jump 21.9° > 20°
+132638.738833,pred_reset,gating: jump 22.1° > 20°
+132643.612821,pred_reset,gating: jump 22.3° > 20°
+132644.931166,clock_sync,drift_ppm=-2454.8 n_bins=60 span_s=58.2 rtt_min_s=0.0046381999854929745 n_updates=27281 n_resets=0 last_update_age_s=0.185
+132646.739572,pred_reset,gating: jump 22.1° > 20°
+132648.738416,pred_reset,gating: jump 26.8° > 20°
+132654.613383,pred_reset,gating: jump 20.6° > 20°
+132654.93477,clock_sync,drift_ppm=-2455.0 n_bins=60 span_s=58.5 rtt_min_s=0.0046381999854929745 n_updates=27321 n_resets=0 last_update_age_s=0.125

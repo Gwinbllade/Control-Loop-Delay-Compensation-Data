@@ -1,0 +1,26 @@
+t,type,details
+185133.530774,mode_switch,mode=pred_ang horizon_s=0.25
+185133.530782,home,start
+185135.171018,latency_estimate,tau_cam=0.050 lag=0.090 H=0.290 contrast=0.00
+185140.152181,latency_estimate,tau_cam=0.050 lag=0.100 H=0.157 contrast=0.00
+185143.138504,clock_sync,drift_ppm=-2463.1 n_bins=60 span_s=59.3 rtt_min_s=0.0023133000067900866 n_updates=49224 n_resets=0 last_update_age_s=0.234
+185145.27983,latency_estimate,tau_cam=0.050 lag=0.116 H=0.300 contrast=0.00
+185148.050131,track_reinit,"innovation -75.2° (std 12.2°, dt=125 ms), v0=(-13, +121) °/s"
+185150.026699,track_reinit,"innovation -99.7° (std 12.1°, dt=125 ms), v0=(-88, +0) °/s"
+185150.40704,latency_estimate,tau_cam=0.050 lag=0.121 H=0.182 contrast=0.00
+185153.141636,clock_sync,drift_ppm=-2463.6 n_bins=60 span_s=59.5 rtt_min_s=0.0023133000067900866 n_updates=49264 n_resets=0 last_update_age_s=0.176
+185155.404056,latency_estimate,tau_cam=0.050 lag=0.122 H=0.180 contrast=0.00
+185160.527358,latency_estimate,tau_cam=0.050 lag=0.120 H=0.177 contrast=0.00
+185163.145016,clock_sync,drift_ppm=-2462.6 n_bins=60 span_s=58.7 rtt_min_s=0.0024698000052012503 n_updates=49304 n_resets=0 last_update_age_s=0.115
+185164.420506,track_reinit,"innovation -75.2° (std 12.2°, dt=125 ms), v0=(+51, +92) °/s"
+185165.526629,latency_estimate,tau_cam=0.050 lag=0.119 H=0.220 contrast=0.00
+185166.276478,track_reinit,"innovation -95.1° (std 12.1°, dt=125 ms), v0=(-84, +110) °/s"
+185170.536495,latency_estimate,tau_cam=0.050 lag=0.121 H=0.186 contrast=0.00
+185173.026343,track_reinit,"innovation -98.7° (std 13.9°, dt=125 ms), v0=(+85, -0) °/s"
+185173.148418,clock_sync,drift_ppm=-2463.2 n_bins=60 span_s=58.7 rtt_min_s=0.0028519000043161213 n_updates=49344 n_resets=0 last_update_age_s=0.054
+185175.691901,latency_estimate,tau_cam=0.050 lag=0.122 H=0.209 contrast=0.00
+185180.776063,latency_estimate,tau_cam=0.050 lag=0.122 H=0.178 contrast=0.00
+185183.152327,clock_sync,drift_ppm=-2461.0 n_bins=60 span_s=59.2 rtt_min_s=0.0028519000043161213 n_updates=49383 n_resets=0 last_update_age_s=0.246
+185185.906894,latency_estimate,tau_cam=0.050 lag=0.118 H=0.179 contrast=0.00
+185191.042717,latency_estimate,tau_cam=0.050 lag=0.115 H=0.187 contrast=0.00
+185193.156503,clock_sync,drift_ppm=-2460.5 n_bins=60 span_s=59.2 rtt_min_s=0.0024978999863378704 n_updates=49423 n_resets=0 last_update_age_s=0.196

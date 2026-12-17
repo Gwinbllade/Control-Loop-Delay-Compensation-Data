@@ -1,0 +1,7 @@
+t,type,details
+1000,mode_switch,mode=pred_img horizon_s=0.25
+1000,home,start
+1013.019321,frame_drop,gap 52.7 ms
+1049.633333,target_lost,frame=1489
+1049.878082,pred_reset,target not found for 11 frames in a row (0.37 s)
+1049.933333,target_reacquired,frame=1498 lost_s=0.300

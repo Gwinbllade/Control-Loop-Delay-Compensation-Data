@@ -1,0 +1,11 @@
+t,type,details
+133804.564863,mode_switch,mode=reactive horizon_s=0.25
+133804.564869,home,start
+133805.317492,clock_sync,drift_ppm=-2452.3 n_bins=60 span_s=58.5 rtt_min_s=0.0022948000114411116 n_updates=31893 n_resets=0 last_update_age_s=0.157
+133815.319804,clock_sync,drift_ppm=-2452.3 n_bins=60 span_s=59.0 rtt_min_s=0.0022948000114411116 n_updates=31933 n_resets=0 last_update_age_s=0.095
+133825.324359,clock_sync,drift_ppm=-2453.0 n_bins=60 span_s=59.0 rtt_min_s=0.0022948000114411116 n_updates=31973 n_resets=0 last_update_age_s=0.036
+133832.64459,target_lost,frame=211
+133832.894452,target_reacquired,frame=213 lost_s=0.250
+133834.144505,target_lost,frame=223
+133834.901618,search_start,"target not seen for 1.13 s; pan=53 tilt=166, direction +1, tilt bands 161, 136, 110"
+133835.326598,clock_sync,drift_ppm=-2455.8 n_bins=60 span_s=59.0 rtt_min_s=0.0022948000114411116 n_updates=32012 n_resets=0 last_update_age_s=0.226

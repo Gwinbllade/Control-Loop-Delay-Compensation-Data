@@ -1,0 +1,100 @@
+t,type,details
+126007.871538,mode_switch,mode=pred_ang horizon_s=0.2
+126007.871544,home,start
+126012.753579,clock_sync,drift_ppm=-2455.7 n_bins=60 span_s=59.0 rtt_min_s=0.0026231000083498657 n_updates=923 n_resets=0 last_update_age_s=0.005
+126022.757077,clock_sync,drift_ppm=-2456.5 n_bins=60 span_s=58.7 rtt_min_s=0.0026231000083498657 n_updates=962 n_resets=0 last_update_age_s=0.196
+126025.874731,pred_reset,gating: jump 9.6° > 8°
+126026.00037,pred_reset,gating: jump 8.5° > 8°
+126029.126005,pred_reset,gating: jump 10.7° > 8°
+126032.125813,pred_reset,gating: jump 11.9° > 8°
+126032.375821,pred_reset,gating: jump 11.9° > 8°
+126032.49848,pred_reset,gating: jump 13.8° > 8°
+126032.627012,pred_reset,gating: jump 12.5° > 8°
+126032.760535,clock_sync,drift_ppm=-2454.0 n_bins=60 span_s=59.5 rtt_min_s=0.003603100005420856 n_updates=1002 n_resets=0 last_update_age_s=0.135
+126034.762766,pred_reset,gating: jump 8.4° > 8°
+126037.125789,pred_reset,gating: jump 15.8° > 8°
+126037.392821,pred_reset,gating: jump 9.5° > 8°
+126037.5089,pred_reset,gating: jump 15.4° > 8°
+126039.640293,pred_reset,gating: jump 18.8° > 8°
+126041.624665,pred_reset,gating: jump 19.7° > 8°
+126042.24892,pred_reset,gating: jump 8.6° > 8°
+126042.764781,clock_sync,drift_ppm=-2454.0 n_bins=60 span_s=59.0 rtt_min_s=0.003697400010423735 n_updates=1042 n_resets=0 last_update_age_s=0.077
+126043.123597,pred_reset,gating: jump 10.6° > 8°
+126043.374606,pred_reset,gating: jump 9.8° > 8°
+126043.624071,pred_reset,gating: jump 15.8° > 8°
+126043.748274,pred_reset,gating: jump 12.6° > 8°
+126044.139414,pred_reset,gating: jump 16.2° > 8°
+126044.254433,pred_reset,gating: jump 10.1° > 8°
+126044.623994,pred_reset,gating: jump 20.1° > 8°
+126045.134772,pred_reset,target not found for 4 frames in a row (0.50 s)
+126045.116628,target_lost,frame=286
+126045.741684,target_reacquired,frame=291 lost_s=0.625
+126045.887929,pred_reset,gating: jump 10.0° > 8°
+126046.0203,pred_reset,gating: jump 8.9° > 8°
+126046.252718,pred_reset,gating: jump 32.3° > 8°
+126046.873795,pred_reset,gating: jump 25.8° > 8°
+126047.391882,pred_reset,gating: jump 11.1° > 8°
+126047.510433,pred_reset,gating: jump 14.2° > 8°
+126047.991465,target_lost,frame=309
+126048.123607,pred_reset,target not found for 5 frames in a row (0.62 s)
+126049.261614,search_start,"target not seen for 1.13 s; pan=42 tilt=168, direction +1, tilt bands 161, 136, 110"
+126049.875325,search_found,"searched 0.62 s, target absent 1.75 s, pan=62 tilt=167"
+126049.866623,target_reacquired,frame=324 lost_s=1.875
+126049.999497,pred_reset,gating: jump 8.6° > 8°
+126050.141054,pred_reset,gating: jump 11.8° > 8°
+126050.373654,pred_reset,gating: jump 27.9° > 8°
+126050.650125,pred_reset,gating: jump 9.1° > 8°
+126050.749093,pred_reset,gating: jump 12.2° > 8°
+126050.873702,pred_reset,gating: jump 9.5° > 8°
+126051.009868,pred_reset,gating: jump 11.1° > 8°
+126051.508573,pred_reset,target not found for 4 frames in a row (0.50 s)
+126051.491551,target_lost,frame=337
+126052.637044,search_start,"target not seen for 1.13 s; pan=54 tilt=168, direction +1, tilt bands 161, 136, 110"
+126052.76822,clock_sync,drift_ppm=-2456.7 n_bins=60 span_s=58.7 rtt_min_s=0.004192099993815646 n_updates=1082 n_resets=0 last_update_age_s=0.014
+126053.000087,search_found,"searched 0.37 s, target absent 1.50 s, pan=66 tilt=167"
+126052.991261,target_reacquired,frame=349 lost_s=1.500
+126053.136207,pred_reset,gating: jump 13.9° > 8°
+126053.499683,pred_reset,gating: jump 18.2° > 8°
+126053.750456,pred_reset,gating: jump 14.4° > 8°
+126053.873268,pred_reset,gating: jump 15.4° > 8°
+126054.491204,target_lost,frame=361
+126054.623281,pred_reset,target not found for 5 frames in a row (0.62 s)
+126055.622043,search_start,"target not seen for 1.00 s; pan=46 tilt=154, direction +1, tilt bands 161, 136, 110"
+126056.127775,search_found,"searched 0.50 s, target absent 1.50 s, pan=62 tilt=155"
+126056.116596,target_reacquired,frame=374 lost_s=1.625
+126056.261928,pred_reset,gating: jump 14.9° > 8°
+126056.386049,pred_reset,gating: jump 14.3° > 8°
+126056.509173,pred_reset,gating: jump 14.8° > 8°
+126056.749737,pred_reset,gating: jump 21.1° > 8°
+126056.888729,pred_reset,gating: jump 21.1° > 8°
+126057.000796,pred_reset,gating: jump 11.1° > 8°
+126057.491426,target_lost,frame=385
+126057.623962,pred_reset,target not found for 5 frames in a row (0.62 s)
+126058.623638,search_start,"target not seen for 1.00 s; pan=35 tilt=164, direction +1, tilt bands 161, 136, 110"
+126058.998944,search_found,"searched 0.37 s, target absent 1.38 s, pan=47 tilt=163"
+126058.991458,target_reacquired,frame=397 lost_s=1.500
+126059.124603,pred_reset,gating: jump 12.2° > 8°
+126059.248447,pred_reset,gating: jump 12.9° > 8°
+126059.393416,pred_reset,gating: jump 9.6° > 8°
+126059.503285,pred_reset,gating: jump 12.4° > 8°
+126059.641737,pred_reset,gating: jump 12.3° > 8°
+126060.123981,pred_reset,target not found for 4 frames in a row (0.50 s)
+126060.116607,target_lost,frame=406
+126061.25066,search_start,"target not seen for 1.12 s; pan=52 tilt=169, direction +1, tilt bands 161, 136, 110"
+126061.505526,search_found,"searched 0.25 s, target absent 1.37 s, pan=60 tilt=169"
+126061.491494,target_reacquired,frame=417 lost_s=1.375
+126061.624744,pred_reset,gating: jump 13.6° > 8°
+126061.773865,pred_reset,gating: jump 10.3° > 8°
+126061.873047,pred_reset,gating: jump 10.4° > 8°
+126061.997973,pred_reset,gating: jump 8.7° > 8°
+126062.251234,pred_reset,gating: jump 8.6° > 8°
+126062.375422,pred_reset,gating: jump 14.7° > 8°
+126062.772149,clock_sync,drift_ppm=-2457.4 n_bins=60 span_s=58.7 rtt_min_s=0.0021462999866344035 n_updates=1121 n_resets=0 last_update_age_s=0.217
+126062.866324,target_lost,frame=428
+126063.006188,pred_reset,target not found for 5 frames in a row (0.62 s)
+126063.998373,search_start,"target not seen for 1.00 s; pan=62 tilt=169, direction +1, tilt bands 161, 136, 110"
+126065.49824,search_found,"searched 1.50 s, target absent 2.50 s, pan=110 tilt=166"
+126065.491348,target_reacquired,frame=449 lost_s=2.625
+126065.882464,pred_reset,gating: jump 9.0° > 8°
+126066.139567,pred_reset,gating: jump 10.1° > 8°
+126066.506193,pred_reset,gating: jump 9.2° > 8°

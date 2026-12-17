@@ -1,0 +1,23 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1000.0151,latency_estimate,tau_cam=0.185 lag=0.090 H=0.415 contrast=0.00
+1005.042614,latency_estimate,tau_cam=0.184 lag=0.125 H=0.386 contrast=25.28
+1009.673582,track_reinit,"innovation +14.6° (std 2.3°, dt=33 ms), v0=(+0, -21) °/s"
+1010.074349,latency_estimate,tau_cam=0.164 lag=0.107 H=0.279 contrast=0.79
+1015.105465,latency_estimate,tau_cam=0.131 lag=0.110 H=0.370 contrast=3.97
+1020.17641,latency_estimate,tau_cam=0.132 lag=0.110 H=0.410 contrast=8.78
+1022.348877,track_reinit,"innovation +15.9° (std 2.2°, dt=33 ms), v0=(-24, +27) °/s"
+1025.173351,latency_estimate,tau_cam=0.189 lag=0.120 H=0.428 contrast=3.86
+1030.209774,latency_estimate,tau_cam=0.190 lag=0.121 H=0.430 contrast=13.32
+1035.240216,latency_estimate,tau_cam=0.190 lag=0.117 H=0.324 contrast=24.05
+1036.473297,track_reinit,"innovation -21.3° (std 2.3°, dt=33 ms), v0=(+0, +0) °/s"
+1036.940147,track_reinit,"innovation +20.9° (std 2.2°, dt=33 ms), v0=(+21, +0) °/s"
+1040.274148,latency_estimate,tau_cam=0.131 lag=0.120 H=0.325 contrast=3.58
+1045.308761,latency_estimate,tau_cam=0.131 lag=0.119 H=0.383 contrast=13.82
+1050.140098,track_reinit,"innovation +20.8° (std 2.4°, dt=33 ms), v0=(+0, -23) °/s"
+1050.339451,latency_estimate,tau_cam=0.131 lag=0.115 H=0.253 contrast=1.69
+1050.412453,track_reinit,"innovation +17.6° (std 2.0°, dt=33 ms), v0=(+78, -11) °/s"
+1050.673029,track_reinit,"innovation -24.0° (std 2.3°, dt=33 ms), v0=(+166, +0) °/s"
+1050.806942,track_reinit,"innovation -19.0° (std 2.1°, dt=33 ms), v0=(-49, +27) °/s"
+1055.378472,latency_estimate,tau_cam=0.199 lag=0.109 H=0.444 contrast=3.49

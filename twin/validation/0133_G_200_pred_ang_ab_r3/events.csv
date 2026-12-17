@@ -1,0 +1,48 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1002.039451,pred_reset,gating: jump 25.2° > 20°
+1003.909094,pred_reset,gating: jump 20.5° > 20°
+1004.081803,pred_reset,gating: jump 27.1° > 20°
+1004.833333,target_lost,frame=145
+1004.9,target_reacquired,frame=147 lost_s=0.067
+1006,target_lost,frame=180
+1006.133333,target_reacquired,frame=184 lost_s=0.133
+1006.639762,pred_reset,gating: jump 23.7° > 20°
+1008.208205,pred_reset,gating: jump 20.5° > 20°
+1008.307241,pred_reset,gating: jump 29.3° > 20°
+1008.427318,pred_reset,gating: jump 23.6° > 20°
+1009.107354,pred_reset,gating: jump 34.0° > 20°
+1009.174077,pred_reset,gating: jump 22.1° > 20°
+1010.414281,pred_reset,gating: jump 20.4° > 20°
+1011.406611,pred_reset,gating: jump 20.2° > 20°
+1011.507879,pred_reset,gating: jump 20.9° > 20°
+1013.489861,frame_drop,gap 89.9 ms
+1014.130019,pred_reset,gating: jump 48.4° > 20°
+1014.166044,pred_reset,gating: jump 20.3° > 20°
+1014.230576,pred_reset,gating: jump 20.7° > 20°
+1014.368317,pred_reset,gating: jump 29.0° > 20°
+1014.508124,pred_reset,gating: jump 22.0° > 20°
+1014.566842,pred_reset,gating: jump 37.9° > 20°
+1015.098932,pred_reset,gating: jump 20.9° > 20°
+1015.173505,pred_reset,gating: jump 24.6° > 20°
+1015.263864,pred_reset,gating: jump 21.6° > 20°
+1018.398547,pred_reset,gating: jump 23.1° > 20°
+1018.530478,pred_reset,gating: jump 25.1° > 20°
+1018.664076,pred_reset,gating: jump 26.2° > 20°
+1018.765691,pred_reset,gating: jump 23.6° > 20°
+1018.864465,pred_reset,gating: jump 26.7° > 20°
+1019.330249,pred_reset,gating: jump 20.4° > 20°
+1019.429876,pred_reset,gating: jump 21.9° > 20°
+1019.534589,pred_reset,gating: jump 27.0° > 20°
+1020.197267,pred_reset,gating: jump 20.6° > 20°
+1020.340719,pred_reset,gating: jump 20.1° > 20°
+1021.947595,pred_reset,gating: jump 20.2° > 20°
+1022.36967,pred_reset,gating: jump 21.7° > 20°
+1024.137146,pred_reset,gating: jump 22.8° > 20°
+1024.5978,pred_reset,gating: jump 21.9° > 20°
+1024.801213,pred_reset,gating: jump 22.4° > 20°
+1025.23127,pred_reset,gating: jump 23.4° > 20°
+1028.089861,target_lost,frame=841
+1028.26687,pred_reset,gating: jump 50.3° > 20°
+1028.256528,target_reacquired,frame=846 lost_s=0.167

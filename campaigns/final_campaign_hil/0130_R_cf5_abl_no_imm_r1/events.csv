@@ -1,0 +1,14 @@
+t,type,details
+133582.580435,mode_switch,mode=pred_ang horizon_s=0.25
+133582.580442,home,start
+133583.953613,latency_estimate,tau_cam=0.160 lag=0.090 H=0.382 contrast=0.00
+133585.240362,clock_sync,drift_ppm=-2455.4 n_bins=60 span_s=58.7 rtt_min_s=0.002159600000595674 n_updates=31018 n_resets=0 last_update_age_s=0.236
+133588.952184,latency_estimate,tau_cam=0.160 lag=0.106 H=0.301 contrast=0.00
+133593.95354,latency_estimate,tau_cam=0.154 lag=0.130 H=0.416 contrast=2.85
+133595.243482,clock_sync,drift_ppm=-2456.9 n_bins=60 span_s=58.5 rtt_min_s=0.002159600000595674 n_updates=31058 n_resets=0 last_update_age_s=0.176
+133598.953273,latency_estimate,tau_cam=0.154 lag=0.122 H=0.378 contrast=2.32
+133603.966783,latency_estimate,tau_cam=0.156 lag=0.113 H=0.387 contrast=1.79
+133605.246977,clock_sync,drift_ppm=-2456.3 n_bins=60 span_s=59.0 rtt_min_s=0.002159600000595674 n_updates=31098 n_resets=0 last_update_age_s=0.114
+133609.079232,latency_estimate,tau_cam=0.200 lag=0.116 H=0.390 contrast=1.32
+133609.820551,target_lost,frame=207
+133610.952997,search_start,"target not seen for 1.13 s; pan=0 tilt=158, direction -1, tilt bands 161, 136, 110"

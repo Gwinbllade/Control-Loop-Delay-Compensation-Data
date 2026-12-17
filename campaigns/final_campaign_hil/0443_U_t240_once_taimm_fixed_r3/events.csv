@@ -1,0 +1,27 @@
+t,type,details
+186976.711351,mode_switch,mode=pred_ang horizon_s=0.25
+186976.71136,home,start
+186978.26724,latency_estimate,tau_cam=0.160 lag=0.090 H=0.385 contrast=0.00
+186983.262516,latency_estimate,tau_cam=0.160 lag=0.105 H=0.334 contrast=0.00
+186983.704029,clock_sync,drift_ppm=-2465.2 n_bins=60 span_s=59.2 rtt_min_s=0.0038019999919924885 n_updates=56539 n_resets=0 last_update_age_s=0.196
+186985.148359,track_reinit,"innovation +119.5° (std 18.0°, dt=125 ms), v0=(+36, -6) °/s"
+186988.266194,latency_estimate,tau_cam=0.160 lag=0.102 H=0.396 contrast=0.00
+186993.391675,latency_estimate,tau_cam=0.160 lag=0.116 H=0.286 contrast=0.00
+186993.706876,clock_sync,drift_ppm=-2467.7 n_bins=60 span_s=59.5 rtt_min_s=0.003378999972483143 n_updates=56579 n_resets=0 last_update_age_s=0.135
+186996.886798,track_reinit,"innovation +54.2° (std 6.6°, dt=125 ms), v0=(+0, +0) °/s"
+186997.388477,track_reinit,"innovation -198.9° (std 16.6°, dt=125 ms), v0=(+0, +0) °/s"
+186998.516492,latency_estimate,tau_cam=0.160 lag=0.119 H=0.289 contrast=0.00
+187003.518189,latency_estimate,tau_cam=0.160 lag=0.118 H=0.353 contrast=0.00
+187003.710117,clock_sync,drift_ppm=-2464.6 n_bins=60 span_s=58.7 rtt_min_s=0.003378999972483143 n_updates=56619 n_resets=0 last_update_age_s=0.074
+187008.638211,latency_estimate,tau_cam=0.160 lag=0.117 H=0.283 contrast=0.00
+187013.714395,clock_sync,drift_ppm=-2464.9 n_bins=60 span_s=58.7 rtt_min_s=0.003378999972483143 n_updates=56659 n_resets=0 last_update_age_s=0.015
+187013.767055,latency_estimate,tau_cam=0.160 lag=0.118 H=0.288 contrast=0.00
+187014.520012,track_reinit,"innovation +124.9° (std 18.2°, dt=125 ms), v0=(+0, +0) °/s"
+187018.768266,latency_estimate,tau_cam=0.160 lag=0.115 H=0.286 contrast=0.00
+187023.717091,clock_sync,drift_ppm=-2467.1 n_bins=60 span_s=58.5 rtt_min_s=0.003378999972483143 n_updates=56698 n_resets=0 last_update_age_s=0.205
+187023.76458,track_reinit,"innovation -83.9° (std 12.5°, dt=125 ms), v0=(+26, +0) °/s"
+187023.914214,latency_estimate,tau_cam=0.160 lag=0.116 H=0.361 contrast=0.00
+187029.013351,latency_estimate,tau_cam=0.160 lag=0.115 H=0.282 contrast=0.00
+187033.721397,clock_sync,drift_ppm=-2463.3 n_bins=60 span_s=59.2 rtt_min_s=0.003378999972483143 n_updates=56738 n_resets=0 last_update_age_s=0.145
+187034.138184,latency_estimate,tau_cam=0.160 lag=0.112 H=0.278 contrast=0.00
+187038.019433,track_reinit,"innovation -97.5° (std 12.9°, dt=125 ms), v0=(+173, -64) °/s"

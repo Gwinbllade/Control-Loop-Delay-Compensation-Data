@@ -1,0 +1,31 @@
+t,type,details
+179217.661174,mode_switch,mode=pred_ang horizon_s=0.2
+179217.661183,home,start
+179221.189578,clock_sync,drift_ppm=-2459.6 n_bins=60 span_s=58.3 rtt_min_s=0.0024127000069711357 n_updates=25690 n_resets=0 last_update_age_s=0.106
+179223.669897,pred_reset,gating: jump 21.2° > 20°
+179223.917893,pred_reset,gating: jump 28.7° > 20°
+179224.167359,pred_reset,gating: jump 22.3° > 20°
+179224.418449,pred_reset,gating: jump 23.0° > 20°
+179231.193017,clock_sync,drift_ppm=-2460.3 n_bins=60 span_s=58.8 rtt_min_s=0.0024127000069711357 n_updates=25730 n_resets=0 last_update_age_s=0.045
+179233.918434,pred_reset,gating: jump 36.7° > 20°
+179234.918855,pred_reset,gating: jump 22.1° > 20°
+179235.296502,pred_reset,gating: jump 26.0° > 20°
+179236.294066,pred_reset,gating: jump 21.5° > 20°
+179236.917332,pred_reset,gating: jump 46.1° > 20°
+179237.542691,pred_reset,gating: jump 22.6° > 20°
+179238.544063,pred_reset,target not found for 3 frames in a row (0.37 s)
+179238.661817,target_lost,frame=168
+179239.544122,search_start,"target not seen for 1.00 s; pan=115 tilt=95, direction -1, tilt bands 161, 136, 110"
+179241.196452,clock_sync,drift_ppm=-2461.2 n_bins=60 span_s=59.3 rtt_min_s=0.0024127000069711357 n_updates=25769 n_resets=0 last_update_age_s=0.236
+179245.184813,search_found,"searched 5.62 s, target absent 6.63 s, pan=49 tilt=136"
+179245.161752,target_reacquired,frame=220 lost_s=6.500
+179251.199846,clock_sync,drift_ppm=-2460.5 n_bins=60 span_s=58.7 rtt_min_s=0.004045400011818856 n_updates=25809 n_resets=0 last_update_age_s=0.176
+179259.796257,pred_reset,gating: jump 20.0° > 20°
+179261.203381,clock_sync,drift_ppm=-2460.3 n_bins=60 span_s=58.5 rtt_min_s=0.004045400011818856 n_updates=25849 n_resets=0 last_update_age_s=0.116
+179262.295227,pred_reset,target not found for 3 frames in a row (0.37 s)
+179262.41175,target_lost,frame=358
+179263.434836,search_start,"target not seen for 1.13 s; pan=175 tilt=122, direction -1, tilt bands 161, 136, 110"
+179269.668392,search_found,"searched 6.25 s, target absent 7.37 s, pan=9 tilt=136"
+179269.66168,target_reacquired,frame=416 lost_s=7.250
+179270.047189,pred_reset,gating: jump 25.0° > 20°
+179271.206835,clock_sync,drift_ppm=-2461.8 n_bins=60 span_s=58.7 rtt_min_s=0.004463099990971386 n_updates=25889 n_resets=0 last_update_age_s=0.054

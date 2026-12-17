@@ -1,0 +1,24 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1000.01513,latency_estimate,tau_cam=0.050 lag=0.090 H=0.280 contrast=0.00
+1005.039737,latency_estimate,tau_cam=0.051 lag=0.152 H=0.334 contrast=13.64
+1010.073263,latency_estimate,tau_cam=0.051 lag=0.115 H=0.275 contrast=21.10
+1015.108574,latency_estimate,tau_cam=0.049 lag=0.107 H=0.221 contrast=18.00
+1020.141017,latency_estimate,tau_cam=0.051 lag=0.111 H=0.203 contrast=25.05
+1020.689861,frame_drop,gap 89.9 ms
+1025.163456,latency_estimate,tau_cam=0.050 lag=0.114 H=0.171 contrast=26.47
+1030.197874,latency_estimate,tau_cam=0.050 lag=0.114 H=0.173 contrast=19.08
+1035.23178,latency_estimate,tau_cam=0.050 lag=0.121 H=0.179 contrast=28.79
+1040.265447,latency_estimate,tau_cam=0.050 lag=0.125 H=0.184 contrast=38.96
+1044.589861,target_lost,frame=1336
+1044.723194,target_reacquired,frame=1340 lost_s=0.133
+1045.29725,latency_estimate,tau_cam=0.050 lag=0.131 H=0.189 contrast=12.73
+1050.343495,latency_estimate,tau_cam=0.051 lag=0.131 H=0.202 contrast=19.06
+1052.832388,track_reinit,"innovation +26.2° (std 3.7°, dt=33 ms), v0=(+0, +4) °/s"
+1052.956528,target_lost,frame=1587
+1053.933722,frame_drop,gap 77.2 ms
+1054.373504,search_start,"target not seen for 1.01 s; pan=43 tilt=172, direction +1, tilt bands 161, 136, 110"
+1055.975131,latency_estimate,tau_cam=0.051 lag=0.134 H=0.318 contrast=20.19
+1055.975131,search_found,"searched 1.60 s, target absent 2.61 s, pan=107 tilt=167"
+1055.967055,target_reacquired,frame=1676 lost_s=3.011

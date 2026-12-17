@@ -1,0 +1,6 @@
+t,type,details
+133452.074856,mode_switch,mode=pred_ang horizon_s=0.2
+133452.074864,home,start
+133455.194397,clock_sync,drift_ppm=-2451.6 n_bins=60 span_s=59.0 rtt_min_s=0.002634000004036352 n_updates=30502 n_resets=0 last_update_age_s=0.004
+133465.198849,clock_sync,drift_ppm=-2450.4 n_bins=60 span_s=59.5 rtt_min_s=0.002634000004036352 n_updates=30541 n_resets=0 last_update_age_s=0.196
+133475.202168,clock_sync,drift_ppm=-2452.7 n_bins=60 span_s=59.2 rtt_min_s=0.002255900006275624 n_updates=30581 n_resets=0 last_update_age_s=0.137

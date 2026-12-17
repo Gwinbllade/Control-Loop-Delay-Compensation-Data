@@ -1,0 +1,23 @@
+t,type,details
+177480.326819,mode_switch,mode=pred_ang horizon_s=0.25
+177480.326828,home,start
+177480.584968,clock_sync,drift_ppm=-2458.7 n_bins=60 span_s=58.7 rtt_min_s=0.0022834000119473785 n_updates=18773 n_resets=0 last_update_age_s=0.115
+177481.946202,latency_estimate,tau_cam=0.240 lag=0.090 H=0.463 contrast=0.00
+177486.945318,latency_estimate,tau_cam=0.240 lag=0.132 H=0.406 contrast=0.00
+177490.589276,clock_sync,drift_ppm=-2459.1 n_bins=60 span_s=58.2 rtt_min_s=0.0022834000119473785 n_updates=18813 n_resets=0 last_update_age_s=0.055
+177491.946412,latency_estimate,tau_cam=0.241 lag=0.122 H=0.495 contrast=11.93
+177497.069188,latency_estimate,tau_cam=0.242 lag=0.113 H=0.457 contrast=10.45
+177500.59177,clock_sync,drift_ppm=-2458.7 n_bins=60 span_s=58.5 rtt_min_s=0.0022834000119473785 n_updates=18853 n_resets=0 last_update_age_s=0.004
+177502.194955,latency_estimate,tau_cam=0.241 lag=0.106 H=0.478 contrast=13.85
+177507.321744,latency_estimate,tau_cam=0.241 lag=0.111 H=0.441 contrast=14.60
+177510.596256,clock_sync,drift_ppm=-2458.5 n_bins=60 span_s=58.5 rtt_min_s=0.0029291999817360193 n_updates=18892 n_resets=0 last_update_age_s=0.197
+177512.31942,latency_estimate,tau_cam=0.240 lag=0.112 H=0.358 contrast=19.92
+177517.450202,latency_estimate,tau_cam=0.239 lag=0.110 H=0.381 contrast=16.29
+177518.250934,frame_drop,gap 188.3 ms
+177520.599891,clock_sync,drift_ppm=-2460.2 n_bins=60 span_s=58.2 rtt_min_s=0.0029291999817360193 n_updates=18932 n_resets=0 last_update_age_s=0.136
+177522.444892,latency_estimate,tau_cam=0.239 lag=0.112 H=0.356 contrast=15.13
+177527.577057,latency_estimate,tau_cam=0.239 lag=0.107 H=0.484 contrast=14.24
+177530.603434,clock_sync,drift_ppm=-2460.5 n_bins=60 span_s=58.2 rtt_min_s=0.0029291999817360193 n_updates=18972 n_resets=0 last_update_age_s=0.075
+177532.572314,latency_estimate,tau_cam=0.239 lag=0.112 H=0.457 contrast=15.38
+177537.695989,latency_estimate,tau_cam=0.240 lag=0.116 H=0.489 contrast=19.86
+177540.60649,clock_sync,drift_ppm=-2460.9 n_bins=60 span_s=58.2 rtt_min_s=0.0029291999817360193 n_updates=19012 n_resets=0 last_update_age_s=0.015

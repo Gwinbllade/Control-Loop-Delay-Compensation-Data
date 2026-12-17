@@ -1,0 +1,8 @@
+t,type,details
+177802.497849,mode_switch,mode=reactive horizon_s=0.25
+177802.497856,home,start
+177804.577222,target_lost,frame=3
+177804.952248,target_reacquired,frame=6 lost_s=0.375
+177810.702162,clock_sync,drift_ppm=-2458.8 n_bins=60 span_s=58.5 rtt_min_s=0.0020939999958500266 n_updates=20085 n_resets=0 last_update_age_s=0.146
+177820.705403,clock_sync,drift_ppm=-2459.1 n_bins=60 span_s=58.2 rtt_min_s=0.0020939999958500266 n_updates=20125 n_resets=0 last_update_age_s=0.085
+177830.709121,clock_sync,drift_ppm=-2460.1 n_bins=60 span_s=59.2 rtt_min_s=0.0020939999958500266 n_updates=20165 n_resets=0 last_update_age_s=0.026

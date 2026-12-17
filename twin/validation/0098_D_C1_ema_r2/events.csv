@@ -1,0 +1,6 @@
+t,type,details
+1000,mode_switch,mode=reactive horizon_s=0.25
+1000,home,start
+1013.019321,frame_drop,gap 52.7 ms
+1048.633333,target_lost,frame=1459
+1048.666667,target_reacquired,frame=1460 lost_s=0.033

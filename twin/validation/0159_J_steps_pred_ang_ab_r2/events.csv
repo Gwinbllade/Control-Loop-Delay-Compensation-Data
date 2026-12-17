@@ -1,0 +1,14 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1014.008668,pred_reset,gating: jump 20.1° > 20°
+1014.343172,pred_reset,gating: jump 26.1° > 20°
+1015.075449,pred_reset,gating: jump 21.2° > 20°
+1015.14026,pred_reset,gating: jump 20.8° > 20°
+1019.551322,pred_reset,gating: jump 21.0° > 20°
+1019.606441,pred_reset,gating: jump 33.8° > 20°
+1019.711651,pred_reset,gating: jump 26.7° > 20°
+1021.215725,pred_reset,gating: jump 20.6° > 20°
+1021.247185,pred_reset,gating: jump 21.8° > 20°
+1042.841595,pred_reset,gating: jump 20.3° > 20°
+1059.377194,frame_drop,gap 77.2 ms

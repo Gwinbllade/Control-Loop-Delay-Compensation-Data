@@ -1,0 +1,12 @@
+{
+  "cells": 57,
+  "cells_ok": 49,
+  "pairs": 76,
+  "pairs_agree": 71,
+  "order_agreement": 0.9342105263157895,
+  "mean_abs_diff": 0.2973507947753449,
+  "mean_diff": 0.02078363759314357,
+  "median_ratio": 0.9938815579467353,
+  "correlation": 0.989613306220877,
+  "passed": false
+}

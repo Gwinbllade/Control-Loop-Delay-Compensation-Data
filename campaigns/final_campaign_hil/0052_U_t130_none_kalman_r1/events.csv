@@ -1,0 +1,90 @@
+t,type,details
+130323.584902,mode_switch,mode=pred_ang horizon_s=0.2
+130323.584927,home,start
+130324.143633,clock_sync,drift_ppm=-2456.1 n_bins=60 span_s=59.0 rtt_min_s=0.0043406000040704384 n_updates=18057 n_resets=0 last_update_age_s=0.227
+130325.206227,pred_reset,gating: jump 8.1° > 8°
+130325.328665,pred_reset,gating: jump 8.3° > 8°
+130328.829123,pred_reset,gating: jump 10.5° > 8°
+130329.205205,pred_reset,gating: jump 9.9° > 8°
+130329.838426,pred_reset,gating: jump 11.2° > 8°
+130330.328414,pred_reset,gating: jump 9.2° > 8°
+130330.827629,pred_reset,gating: jump 8.6° > 8°
+130331.953338,pred_reset,gating: jump 8.8° > 8°
+130332.202891,pred_reset,gating: jump 14.3° > 8°
+130332.327368,pred_reset,gating: jump 8.8° > 8°
+130334.146887,clock_sync,drift_ppm=-2457.0 n_bins=60 span_s=59.2 rtt_min_s=0.0026368999970145524 n_updates=18097 n_resets=0 last_update_age_s=0.176
+130337.081582,pred_reset,gating: jump 15.6° > 8°
+130337.204333,pred_reset,gating: jump 14.1° > 8°
+130337.329924,pred_reset,gating: jump 11.6° > 8°
+130337.470574,pred_reset,gating: jump 8.5° > 8°
+130337.828101,pred_reset,gating: jump 9.8° > 8°
+130344.150314,clock_sync,drift_ppm=-2456.6 n_bins=60 span_s=59.5 rtt_min_s=0.0026368999970145524 n_updates=18137 n_resets=0 last_update_age_s=0.115
+130345.57813,pred_reset,gating: jump 10.5° > 8°
+130347.077826,pred_reset,gating: jump 11.1° > 8°
+130347.344164,pred_reset,gating: jump 11.8° > 8°
+130347.829947,pred_reset,gating: jump 8.6° > 8°
+130348.327784,pred_reset,gating: jump 11.5° > 8°
+130348.454439,pred_reset,gating: jump 21.7° > 8°
+130350.579159,pred_reset,gating: jump 9.1° > 8°
+130350.703274,pred_reset,gating: jump 8.2° > 8°
+130351.079227,pred_reset,gating: jump 8.6° > 8°
+130353.077763,pred_reset,gating: jump 9.3° > 8°
+130354.15358,clock_sync,drift_ppm=-2457.6 n_bins=60 span_s=58.2 rtt_min_s=0.0026368999970145524 n_updates=18177 n_resets=0 last_update_age_s=0.055
+130354.577595,pred_reset,gating: jump 9.4° > 8°
+130355.214982,pred_reset,gating: jump 9.1° > 8°
+130355.452678,pred_reset,gating: jump 8.2° > 8°
+130355.703059,pred_reset,gating: jump 9.5° > 8°
+130355.953215,pred_reset,gating: jump 8.9° > 8°
+130356.204394,pred_reset,gating: jump 9.9° > 8°
+130358.330398,pred_reset,gating: jump 10.5° > 8°
+130359.077885,pred_reset,gating: jump 8.8° > 8°
+130359.32781,pred_reset,gating: jump 8.6° > 8°
+130360.203511,pred_reset,gating: jump 8.8° > 8°
+130360.453014,pred_reset,gating: jump 12.3° > 8°
+130361.205072,pred_reset,gating: jump 12.1° > 8°
+130364.157155,clock_sync,drift_ppm=-2457.4 n_bins=60 span_s=59.0 rtt_min_s=0.0026368999970145524 n_updates=18216 n_resets=0 last_update_age_s=0.246
+130364.704469,pred_reset,gating: jump 8.3° > 8°
+130365.078706,pred_reset,gating: jump 15.6° > 8°
+130365.453087,pred_reset,gating: jump 20.6° > 8°
+130365.577126,pred_reset,gating: jump 11.6° > 8°
+130365.70409,pred_reset,gating: jump 10.8° > 8°
+130365.967933,pred_reset,gating: jump 9.4° > 8°
+130366.077645,pred_reset,gating: jump 12.0° > 8°
+130366.328024,pred_reset,gating: jump 8.9° > 8°
+130371.329829,pred_reset,gating: jump 9.9° > 8°
+130371.70403,pred_reset,gating: jump 9.5° > 8°
+130371.958643,pred_reset,gating: jump 9.7° > 8°
+130372.207067,pred_reset,gating: jump 11.2° > 8°
+130372.455713,pred_reset,gating: jump 12.7° > 8°
+130372.59612,pred_reset,gating: jump 17.5° > 8°
+130372.829421,pred_reset,gating: jump 8.5° > 8°
+130373.079899,pred_reset,gating: jump 9.6° > 8°
+130373.453909,pred_reset,gating: jump 9.5° > 8°
+130373.957122,pred_reset,gating: jump 18.6° > 8°
+130374.160383,clock_sync,drift_ppm=-2454.8 n_bins=60 span_s=59.0 rtt_min_s=0.0026368999970145524 n_updates=18256 n_resets=0 last_update_age_s=0.186
+130374.453763,pred_reset,gating: jump 11.3° > 8°
+130374.579687,pred_reset,gating: jump 14.1° > 8°
+130374.954138,pred_reset,gating: jump 9.2° > 8°
+130375.08523,pred_reset,gating: jump 8.7° > 8°
+130375.454616,pred_reset,gating: jump 17.6° > 8°
+130375.703516,pred_reset,gating: jump 8.7° > 8°
+130376.203391,pred_reset,gating: jump 11.8° > 8°
+130376.328029,pred_reset,gating: jump 11.7° > 8°
+130376.577335,pred_reset,gating: jump 12.0° > 8°
+130376.970964,pred_reset,gating: jump 20.2° > 8°
+130377.452841,pred_reset,gating: jump 18.5° > 8°
+130377.828512,pred_reset,gating: jump 10.0° > 8°
+130377.957412,pred_reset,gating: jump 8.4° > 8°
+130378.219877,pred_reset,gating: jump 13.4° > 8°
+130378.455304,pred_reset,gating: jump 10.4° > 8°
+130381.954746,pred_reset,gating: jump 8.3° > 8°
+130382.203322,pred_reset,gating: jump 8.1° > 8°
+130382.328313,pred_reset,gating: jump 9.6° > 8°
+130383.454718,pred_reset,gating: jump 12.4° > 8°
+130383.578776,pred_reset,gating: jump 9.2° > 8°
+130383.952806,pred_reset,gating: jump 13.2° > 8°
+130384.078288,pred_reset,gating: jump 9.9° > 8°
+130384.163929,clock_sync,drift_ppm=-2454.7 n_bins=60 span_s=58.5 rtt_min_s=0.0026368999970145524 n_updates=18296 n_resets=0 last_update_age_s=0.125
+130384.457176,pred_reset,gating: jump 16.7° > 8°
+130384.835993,pred_reset,gating: jump 11.5° > 8°
+130385.088313,pred_reset,gating: jump 8.5° > 8°

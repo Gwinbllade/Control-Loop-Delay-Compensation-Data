@@ -1,0 +1,17 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1000.011091,latency_estimate,tau_cam=0.185 lag=0.090 H=0.411 contrast=0.00
+1005.039837,latency_estimate,tau_cam=0.185 lag=0.143 H=0.403 contrast=26.66
+1010.073615,latency_estimate,tau_cam=0.185 lag=0.105 H=0.421 contrast=22.09
+1015.107957,latency_estimate,tau_cam=0.185 lag=0.111 H=0.429 contrast=19.76
+1020.145053,latency_estimate,tau_cam=0.185 lag=0.114 H=0.435 contrast=19.82
+1025.175578,latency_estimate,tau_cam=0.186 lag=0.121 H=0.429 contrast=17.30
+1030.206995,latency_estimate,tau_cam=0.185 lag=0.108 H=0.411 contrast=38.11
+1032.723194,frame_drop,gap 89.9 ms
+1035.239805,latency_estimate,tau_cam=0.185 lag=0.120 H=0.352 contrast=18.54
+1040.264212,latency_estimate,tau_cam=0.186 lag=0.115 H=0.380 contrast=26.97
+1045.299248,latency_estimate,tau_cam=0.186 lag=0.114 H=0.434 contrast=16.17
+1050.335469,latency_estimate,tau_cam=0.185 lag=0.115 H=0.437 contrast=17.14
+1055.363234,latency_estimate,tau_cam=0.185 lag=0.117 H=0.434 contrast=20.08
+1057.942515,frame_drop,gap 52.7 ms

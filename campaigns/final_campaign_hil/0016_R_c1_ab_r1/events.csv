@@ -1,0 +1,29 @@
+t,type,details
+126495.347234,mode_switch,mode=pred_ang horizon_s=0.2
+126495.347243,home,start
+126502.915511,clock_sync,drift_ppm=-2458.5 n_bins=60 span_s=58.7 rtt_min_s=0.003600699987146072 n_updates=2871 n_resets=0 last_update_age_s=0.065
+126512.919784,clock_sync,drift_ppm=-2457.3 n_bins=60 span_s=59.7 rtt_min_s=0.003600699987146072 n_updates=2911 n_resets=0 last_update_age_s=0.004
+126521.495032,pred_reset,gating: jump 20.8° > 20°
+126522.922197,clock_sync,drift_ppm=-2456.5 n_bins=60 span_s=58.2 rtt_min_s=0.003600699987146072 n_updates=2950 n_resets=0 last_update_age_s=0.196
+126528.369621,pred_reset,target not found for 3 frames in a row (0.37 s)
+126528.870417,pred_reset,gating: jump 22.0° > 20°
+126532.243776,pred_reset,target not found for 3 frames in a row (0.37 s)
+126532.363515,target_lost,frame=294
+126532.926692,clock_sync,drift_ppm=-2455.7 n_bins=60 span_s=59.2 rtt_min_s=0.004377599994768389 n_updates=2990 n_resets=0 last_update_age_s=0.136
+126533.36927,search_start,"target not seen for 1.13 s; pan=147 tilt=170, direction -1, tilt bands 161, 136, 110"
+126534.37213,search_found,"searched 1.00 s, target absent 2.13 s, pan=115 tilt=168"
+126534.36345,target_reacquired,frame=310 lost_s=2.000
+126534.621935,pred_reset,gating: jump 22.2° > 20°
+126534.748617,pred_reset,gating: jump 24.9° > 20°
+126535.247387,pred_reset,gating: jump 20.5° > 20°
+126537.370569,pred_reset,target not found for 3 frames in a row (0.37 s)
+126537.488321,target_lost,frame=335
+126538.495472,search_start,"target not seen for 1.12 s; pan=12 tilt=170, direction +1, tilt bands 161, 136, 110"
+126539.626029,search_found,"searched 1.12 s, target absent 2.25 s, pan=48 tilt=168"
+126539.613069,target_reacquired,frame=352 lost_s=2.125
+126540.122062,pred_reset,gating: jump 22.2° > 20°
+126540.618729,pred_reset,target not found for 3 frames in a row (0.37 s)
+126540.738409,target_lost,frame=361
+126541.622605,search_start,"target not seen for 1.00 s; pan=70 tilt=128, direction +1, tilt bands 161, 136, 110"
+126542.930275,clock_sync,drift_ppm=-2455.2 n_bins=60 span_s=59.0 rtt_min_s=0.004377599994768389 n_updates=3030 n_resets=0 last_update_age_s=0.075
+126552.933882,clock_sync,drift_ppm=-2457.1 n_bins=60 span_s=58.2 rtt_min_s=0.004377599994768389 n_updates=3070 n_resets=0 last_update_age_s=0.015

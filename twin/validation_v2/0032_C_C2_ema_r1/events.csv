@@ -1,0 +1,6 @@
+t,type,details
+1000,mode_switch,mode=reactive horizon_s=0.25
+1000,home,start
+1009.489861,frame_drop,gap 89.9 ms
+1011.213055,frame_drop,gap 89.9 ms
+1015.665709,frame_drop,gap 52.7 ms

@@ -1,0 +1,10 @@
+t,type,details
+1000,mode_switch,mode=pred_ang horizon_s=0.25
+1000,home,start
+1000.006744,latency_estimate,tau_cam=0.160 lag=0.090 H=0.382 contrast=0.00
+1005.006931,latency_estimate,tau_cam=0.160 lag=0.140 H=0.391 contrast=0.00
+1010.011448,latency_estimate,tau_cam=0.164 lag=0.097 H=0.398 contrast=8.46
+1015.013705,latency_estimate,tau_cam=0.166 lag=0.099 H=0.380 contrast=3.90
+1020.007241,latency_estimate,tau_cam=0.217 lag=0.105 H=0.454 contrast=6.36
+1025.006841,latency_estimate,tau_cam=0.231 lag=0.105 H=0.457 contrast=6.29
+1030.007234,latency_estimate,tau_cam=0.208 lag=0.104 H=0.444 contrast=6.58

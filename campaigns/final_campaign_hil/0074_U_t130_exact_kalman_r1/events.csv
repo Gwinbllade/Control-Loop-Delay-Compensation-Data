@@ -1,0 +1,13 @@
+t,type,details
+131255.752429,mode_switch,mode=pred_ang horizon_s=0.2
+131255.752435,home,start
+131264.466073,clock_sync,drift_ppm=-2454.6 n_bins=60 span_s=59.5 rtt_min_s=0.0028230999887455255 n_updates=21795 n_resets=0 last_update_age_s=0.015
+131274.469128,clock_sync,drift_ppm=-2455.5 n_bins=60 span_s=58.7 rtt_min_s=0.0028230999887455255 n_updates=21834 n_resets=0 last_update_age_s=0.205
+131284.30579,target_lost,frame=216
+131284.437248,pred_reset,target not found for 5 frames in a row (0.62 s)
+131284.472623,clock_sync,drift_ppm=-2456.8 n_bins=60 span_s=59.0 rtt_min_s=0.0028230999887455255 n_updates=21874 n_resets=0 last_update_age_s=0.146
+131285.055861,target_reacquired,frame=222 lost_s=0.750
+131285.436949,pred_reset,gating: jump 8.3° > 8°
+131294.475936,clock_sync,drift_ppm=-2456.0 n_bins=60 span_s=58.7 rtt_min_s=0.0028230999887455255 n_updates=21914 n_resets=0 last_update_age_s=0.085
+131304.479408,clock_sync,drift_ppm=-2453.5 n_bins=60 span_s=59.2 rtt_min_s=0.0040065000066533685 n_updates=21954 n_resets=0 last_update_age_s=0.024
+131314.482784,clock_sync,drift_ppm=-2453.6 n_bins=60 span_s=59.0 rtt_min_s=0.0040065000066533685 n_updates=21993 n_resets=0 last_update_age_s=0.215

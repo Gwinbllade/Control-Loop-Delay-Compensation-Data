@@ -1,0 +1,22 @@
+t,type,details
+131193.677941,mode_switch,mode=pred_ang horizon_s=0.25
+131193.677948,home,start
+131194.441186,clock_sync,drift_ppm=-2455.7 n_bins=60 span_s=58.2 rtt_min_s=0.0045365999976638705 n_updates=21516 n_resets=0 last_update_age_s=0.195
+131195.301949,latency_estimate,tau_cam=0.130 lag=0.090 H=0.366 contrast=0.00
+131200.286566,latency_estimate,tau_cam=0.130 lag=0.103 H=0.282 contrast=0.00
+131204.444501,clock_sync,drift_ppm=-2455.5 n_bins=60 span_s=58.7 rtt_min_s=0.004582800000207499 n_updates=21556 n_resets=0 last_update_age_s=0.135
+131205.287222,latency_estimate,tau_cam=0.130 lag=0.088 H=0.350 contrast=0.00
+131210.410774,latency_estimate,tau_cam=0.130 lag=0.106 H=0.346 contrast=0.00
+131214.447781,clock_sync,drift_ppm=-2456.4 n_bins=60 span_s=58.7 rtt_min_s=0.004582800000207499 n_updates=21596 n_resets=0 last_update_age_s=0.075
+131215.423426,latency_estimate,tau_cam=0.130 lag=0.100 H=0.373 contrast=0.00
+131220.536655,latency_estimate,tau_cam=0.130 lag=0.109 H=0.337 contrast=0.00
+131224.451213,clock_sync,drift_ppm=-2455.0 n_bins=60 span_s=59.2 rtt_min_s=0.004167300008703023 n_updates=21636 n_resets=0 last_update_age_s=0.014
+131225.660282,latency_estimate,tau_cam=0.130 lag=0.117 H=0.259 contrast=0.00
+131230.661281,latency_estimate,tau_cam=0.130 lag=0.115 H=0.253 contrast=0.00
+131234.456092,clock_sync,drift_ppm=-2457.2 n_bins=60 span_s=58.7 rtt_min_s=0.004167300008703023 n_updates=21675 n_resets=0 last_update_age_s=0.206
+131235.667197,latency_estimate,tau_cam=0.130 lag=0.108 H=0.262 contrast=0.00
+131240.790989,latency_estimate,tau_cam=0.130 lag=0.099 H=0.364 contrast=0.00
+131244.459502,clock_sync,drift_ppm=-2455.3 n_bins=60 span_s=59.2 rtt_min_s=0.0028230999887455255 n_updates=21715 n_resets=0 last_update_age_s=0.146
+131245.797559,latency_estimate,tau_cam=0.130 lag=0.104 H=0.360 contrast=0.00
+131250.910562,latency_estimate,tau_cam=0.130 lag=0.112 H=0.373 contrast=0.00
+131254.462751,clock_sync,drift_ppm=-2455.9 n_bins=60 span_s=58.5 rtt_min_s=0.0028230999887455255 n_updates=21755 n_resets=0 last_update_age_s=0.085

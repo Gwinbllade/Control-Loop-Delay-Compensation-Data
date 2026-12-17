@@ -1,0 +1,26 @@
+t,type,details
+182638.987267,mode_switch,mode=pred_img horizon_s=0.15
+182638.987274,home,start
+182640.400472,pred_reset,gating: jump 22.3° > 20°
+182641.025935,pred_reset,gating: jump 23.9° > 20°
+182642.30473,clock_sync,drift_ppm=-2464.4 n_bins=60 span_s=59.0 rtt_min_s=0.0022779999999329448 n_updates=39285 n_resets=0 last_update_age_s=0.235
+182643.899983,pred_reset,target not found for 3 frames in a row (0.37 s)
+182644.017236,target_lost,frame=35
+182644.517255,target_reacquired,frame=39 lost_s=0.500
+182645.401357,pred_reset,gating: jump 20.8° > 20°
+182648.159881,pred_reset,gating: jump 20.5° > 20°
+182649.664267,pred_reset,target not found for 3 frames in a row (0.38 s)
+182649.767359,target_lost,frame=81
+182650.642017,target_reacquired,frame=88 lost_s=0.875
+182652.308095,clock_sync,drift_ppm=-2466.5 n_bins=60 span_s=58.7 rtt_min_s=0.002751799998804927 n_updates=39325 n_resets=0 last_update_age_s=0.175
+182653.39821,pred_reset,target not found for 3 frames in a row (0.38 s)
+182653.517203,target_lost,frame=111
+182653.643064,target_reacquired,frame=112 lost_s=0.126
+182657.523075,pred_reset,gating: jump 32.0° > 20°
+182659.023927,pred_reset,target not found for 3 frames in a row (0.38 s)
+182659.142315,target_lost,frame=156
+182660.017279,target_reacquired,frame=163 lost_s=0.875
+182662.313036,clock_sync,drift_ppm=-2464.1 n_bins=60 span_s=58.7 rtt_min_s=0.002751799998804927 n_updates=39365 n_resets=0 last_update_age_s=0.117
+182663.412416,pred_reset,target not found for 3 frames in a row (0.37 s)
+182663.517371,target_lost,frame=191
+182664.399754,search_start,"target not seen for 1.00 s; pan=84 tilt=175, direction +1, tilt bands 161, 136, 110"

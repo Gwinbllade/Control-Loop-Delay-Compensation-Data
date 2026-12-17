@@ -1,0 +1,3 @@
+t,type,details
+1000,mode_switch,mode=reactive horizon_s=0.25
+1000,home,start

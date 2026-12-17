@@ -1,0 +1,9 @@
+t,type,details
+131379.603178,mode_switch,mode=pred_ang horizon_s=0.2
+131379.603185,home,start
+131384.507523,clock_sync,drift_ppm=-2456.0 n_bins=60 span_s=58.7 rtt_min_s=0.004239200003212318 n_updates=22272 n_resets=0 last_update_age_s=0.034
+131394.510655,clock_sync,drift_ppm=-2456.9 n_bins=60 span_s=58.5 rtt_min_s=0.004239200003212318 n_updates=22311 n_resets=0 last_update_age_s=0.225
+131404.51534,clock_sync,drift_ppm=-2455.2 n_bins=60 span_s=59.0 rtt_min_s=0.004239200003212318 n_updates=22351 n_resets=0 last_update_age_s=0.166
+131406.992256,target_lost,frame=207
+131407.127628,pred_reset,target not found for 5 frames in a row (0.62 s)
+131408.139057,search_start,"target not seen for 1.00 s; pan=2 tilt=173, direction -1, tilt bands 161, 136, 110"

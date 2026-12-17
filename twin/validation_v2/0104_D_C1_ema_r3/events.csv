@@ -1,0 +1,9 @@
+t,type,details
+1000,mode_switch,mode=reactive horizon_s=0.25
+1000,home,start
+1051.1,target_lost,frame=1533
+1051.6,target_reacquired,frame=1548 lost_s=0.500
+1053.833333,target_lost,frame=1615
+1054.774022,search_start,"target not seen for 1.03 s; pan=110 tilt=170, direction +1, tilt bands 161, 136, 110"
+1054.942019,search_found,"searched 0.17 s, target absent 1.20 s, pan=117 tilt=169"
+1054.933333,target_reacquired,frame=1648 lost_s=1.100

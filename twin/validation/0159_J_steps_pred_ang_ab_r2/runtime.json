@@ -1,0 +1,15 @@
+{
+  "duration_s": 60.020267331204195,
+  "cpu_process_s": 27.21875,
+  "cpu_load": 0.45349264857154553,
+  "cpu_count": 8,
+  "rows": {
+    "frames": 1800,
+    "servo": 5983,
+    "truth": 1800,
+    "events": 13,
+    "cmds": 1235
+  },
+  "frames": 1800,
+  "median_frame_period_s": 0.03333333333330302
+}
